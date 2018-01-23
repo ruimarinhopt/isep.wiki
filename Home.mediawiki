@@ -21,9 +21,8 @@ texto
 Eu ~~~
 ==Imagens==
 
-
+[]
 [http://helpwiki.evergreen.edu/wiki/images/1/1b/Tesla_portrait.gif]
 [https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg]
-https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg
-![texo](https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg)
+[[https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg]]
 
