@@ -19,6 +19,7 @@ texto
 [LinkTest[http://www.google.com] ]</br>
 Eu ~~~
 ==Imagens==
-<gallery>
-Image:http://helpwiki.evergreen.edu/wiki/images/1/1b/Tesla_portrait.gif
-</gallery>
+
+
+[http://helpwiki.evergreen.edu/wiki/images/1/1b/Tesla_portrait.gif]
+[https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg]
