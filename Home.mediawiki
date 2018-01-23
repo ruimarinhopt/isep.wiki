@@ -12,5 +12,9 @@ texto
 *lv1
 texto
 ==Testet1v2==
+# Link Normal https://www.google.com
+# Link dentro de parentises retos  [htttp://www.google.com]
+# Link com titulo diferente [htttp://www.google.com Link]
+# Link dentro da pagina [[Testet2]]
 [LinkTest[htttp://www.google.com] ]</br>
 Eu ~~~
