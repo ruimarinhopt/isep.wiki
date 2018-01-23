@@ -1,4 +1,4 @@
-Manual:$wgAllowExternalImages
+![texo](https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg)
 ==Testet1==
 texto
 ===Testet2===
@@ -25,5 +25,5 @@ Eu ~~~
 [http://helpwiki.evergreen.edu/wiki/images/1/1b/Tesla_portrait.gif]
 [https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg]
 https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg
-
+![texo](https://www.imagensgratis.blog.br/imagens/imagens-imagens-gratis-4.jpg)
 
