@@ -18,3 +18,6 @@ texto
 # Link dentro da pagina [[Testet2]]
 [LinkTest[http://www.google.com] ]</br>
 Eu ~~~
+==Imagens==
+<gallery>
+Image:http://helpwiki.evergreen.edu/wiki/images/1/1b/Tesla_portrait.gif
